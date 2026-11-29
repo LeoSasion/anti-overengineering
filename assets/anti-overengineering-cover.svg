@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1672" height="941" viewBox="0 0 1672 941" role="img" aria-labelledby="title desc">
+<title id="title">anti-overengineering — 约束边界，自由实现</title>
+<desc id="desc">六层工程指导矩阵，以及 AI 编程特点和反过度工程原则。</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101017"/><stop offset=".55" stop-color="#090a10"/><stop offset="1" stop-color="#171326"/></linearGradient>
+ <linearGradient id="accent" x2="1"><stop stop-color="#9b7cff"/><stop offset="1" stop-color="#6f65d9"/></linearGradient>
+ <linearGradient id="panel" x2="0" y2="1"><stop stop-color="#1b1a27"/><stop offset="1" stop-color="#11121a"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#8b79e8" opacity=".35"/></pattern>
+</defs>
+<rect width="1672" height="941" fill="url(#bg)"/>
+<path d="M0 160 Q260 10 520 120 T1040 100 T1672 80" fill="none" stroke="url(#accent)" stroke-width="1" opacity=".35"/>
+<path d="M0 0H1672V170H0Z" fill="url(#dots)" opacity=".38"/>
+<text x="836" y="76" fill="#f4f1ff" font-family="Inter,Arial,sans-serif" font-size="61" font-weight="700" text-anchor="middle" letter-spacing="-1">anti-overengineering</text>
+<text x="836" y="132" fill="#e7e2f7" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="34" text-anchor="middle" letter-spacing="8">约束边界，自由实现</text>
+<path d="M500 154H690M982 154H1172" stroke="#8c79e9" stroke-width="2"/>
+<text x="836" y="184" fill="#a9a1c5" font-family="Inter,Arial,sans-serif" font-size="16" text-anchor="middle" letter-spacing="6">PRAGMATIC AI ENGINEERING</text>
+
+<!-- matrix panel -->
+<rect x="42" y="218" width="1110" height="590" rx="24" fill="url(#panel)" stroke="#51466f" stroke-width="1.5"/>
+<rect x="42" y="218" width="1110" height="590" rx="24" fill="none" stroke="#9b7cff" stroke-opacity=".13" filter="url(#glow)"/>
+<text x="82" y="270" fill="#eeeaff" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="29" font-weight="700">六层工程指导矩阵</text>
+<text x="470" y="268" fill="#8e879e" font-family="Inter,Arial,sans-serif" font-size="17">ENGINEERING GUIDANCE MATRIX</text>
+<rect x="895" y="238" width="225" height="38" rx="19" fill="#211d31" stroke="#7463ad"/>
+<text x="1007" y="263" fill="#c6b7ff" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="16" text-anchor="middle">约束 × 自由 · 分层设计</text>
+<text x="250" y="322" fill="#9e98ad" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="18">层次（做什么）</text>
+<text x="638" y="322" fill="#9e98ad" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="18" text-anchor="middle">建议（怎么做）</text>
+<text x="978" y="322" fill="#9e98ad" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="18" text-anchor="middle">原因（为什么）</text>
+<path d="M180 342V550M180 567V638M180 654V778" stroke="#a48cff" stroke-width="2" opacity=".7"/>
+<text x="130" y="426" fill="#bcaaff" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="19" text-anchor="middle">强约束</text>
+<text x="130" y="454" fill="#9386b5" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" text-anchor="middle">稳定性</text>
+<text x="130" y="594" fill="#c5b8ef" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="17" text-anchor="middle">明确表达</text>
+<text x="130" y="618" fill="#9386b5" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" text-anchor="middle">一致性</text>
+<text x="130" y="711" fill="#c5b8ef" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="18" text-anchor="middle">自由实现</text>
+<text x="130" y="737" fill="#9386b5" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="14" text-anchor="middle">灵活性</text>
+<g font-family="Noto Sans CJK SC,Arial,sans-serif">
+ <g fill="#211d31" stroke="#8e74e8" stroke-width="1.5">
+  <rect x="202" y="342" width="918" height="63" rx="13"/><rect x="202" y="414" width="918" height="63" rx="13"/><rect x="202" y="486" width="918" height="63" rx="13"/>
+ </g>
+ <g fill="#1b1b27" stroke="#464254">
+  <rect x="202" y="567" width="918" height="63" rx="13"/><rect x="202" y="654" width="918" height="55" rx="13"/><rect x="202" y="720" width="918" height="55" rx="13"/>
+ </g>
+ <g fill="#f1edff" font-size="23" font-weight="600">
+  <text x="260" y="381">▱　系统架构</text><text x="260" y="453">⬡　模块边界</text><text x="260" y="525">〈/〉　接口契约</text><text x="260" y="606">▤　业务规则</text><text x="260" y="690">◇　内部实现</text><text x="260" y="756">∞　临时局部逻辑</text>
+ </g>
+ <g font-size="19" text-anchor="middle">
+  <g fill="#d4c8ff"><text x="650" y="381">▣　强约束</text><text x="650" y="453">▣　强约束</text><text x="650" y="525">▣　强约束</text></g>
+  <g fill="#d8d0ec"><text x="650" y="606">▤　明确表达</text><text x="650" y="690">∿　适度自由</text><text x="650" y="756">∞　高度自由</text></g>
+ </g>
+ <g fill="#ddd8eb" font-size="20" text-anchor="middle">
+  <text x="970" y="381">防止架构漂移</text><text x="970" y="453">降低耦合</text><text x="970" y="525">保证协作稳定</text><text x="970" y="606">避免语义偏差</text><text x="970" y="690">让 AI 寻找最优实现</text><text x="970" y="756">避免无意义抽象</text>
+ </g>
+</g>
+
+<!-- side panel -->
+<rect x="1180" y="218" width="450" height="590" rx="24" fill="url(#panel)" stroke="#51466f" stroke-width="1.5"/>
+<text x="1225" y="276" fill="#f0ecff" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="29" font-weight="700">✧　AI 编程的特点</text>
+<g fill="#c9c2d9" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="23">
+ <circle cx="1240" cy="350" r="6" fill="#a48cff"/><text x="1270" y="358">上下文有限</text>
+ <circle cx="1240" cy="415" r="6" fill="#a48cff"/><text x="1270" y="423">局部优化倾向</text>
+ <circle cx="1240" cy="480" r="6" fill="#a48cff"/><text x="1270" y="488">修改具有不确定性</text>
+ <circle cx="1240" cy="545" r="6" fill="#a48cff"/><text x="1270" y="553">容易重复实现</text>
+</g>
+<path d="M1218 594H1590" stroke="#51466f"/>
+<rect x="1210" y="625" width="390" height="135" rx="18" fill="#282139" stroke="#62528d"/>
+<text x="1240" y="673" fill="#d7caff" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20">ⓘ 因此，高内聚、低耦合能显著</text>
+<text x="1240" y="711" fill="#e7e1f5" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="20">降低 AI 的认知负担与修改风险。</text>
+
+<!-- footer -->
+<rect x="42" y="835" width="1588" height="78" rx="25" fill="#191625" stroke="#65538f"/>
+<path d="M120 900Q836 960 1552 900" stroke="url(#accent)" stroke-width="2" fill="none" opacity=".8"/>
+<text x="836" y="886" fill="#f1ecff" font-family="Noto Sans CJK SC,Arial,sans-serif" font-size="30" font-weight="700" text-anchor="middle">◎　减少无意义复杂度，不减少必要工程质量</text>
+</svg>
