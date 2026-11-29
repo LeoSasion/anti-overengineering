@@ -41,6 +41,8 @@ Single Source of Truth · Canonical Implementation · Deep Modules · High Cohes
 
 ## Repository layout
 
+The executable Skill and its references are the single source of truth; there is no parallel documentation copy to drift.
+
 - `SKILL.md` — single entry point, intent router, mode permissions, and selective reference index.
 - `references/principles/` — shared principles and detailed rationale.
 - `references/modes/` — Development, read-only Architecture Audit, and Governance.
@@ -48,7 +50,6 @@ Single Source of Truth · Canonical Implementation · Deep Modules · High Cohes
 - `references/governance/` — mapping, duplicate detection, canonicalization, migration, enforcement, and progress tracking.
 - `references/templates/` — optional governance artifacts.
 - `references/validation/` — routing and permission-boundary test scenarios.
-- `docs/` — finalized Chinese and English architecture guidelines.
 
 ## Design principle
 
@@ -60,7 +61,7 @@ Single Source of Truth · Canonical Implementation · Deep Modules · High Cohes
 
 This repository is an Agent Skill. For compatible agents, install or copy `SKILL.md` and its referenced `references/` files into the agent's supported skill directory. Follow the installation mechanism documented by your agent platform.
 
-The Skill instructions are written in English for broad agent compatibility. The architecture guidelines are available in Chinese and English under `docs/`.
+The Skill instructions are written in English for broad agent compatibility. Shared principles and workflows are organized under `references/`.
 
 ## Influences
 
