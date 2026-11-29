@@ -4,7 +4,7 @@ This skill is an original synthesis shaped by the user's finalized architecture 
 
 ## User-defined architecture guidelines
 
-The foundation is the user's finalized set of principles: Single Responsibility, Low Coupling, Explicit Contract, Minimal Abstraction, Consistent Convention, Incremental Change, anti-overengineering judgment, explicit exceptions, and priority rules. The canonical bilingual documents are preserved in docs/.
+The foundation is the user's finalized set of principles: Single Responsibility, Low Coupling, Explicit Contract, Minimal Abstraction, Consistent Convention, Incremental Change, anti-overengineering judgment, explicit exceptions, and priority rules. The canonical principles are maintained in `references/principles/` and routed through `SKILL.md`.
 
 ## Superpowers
 
