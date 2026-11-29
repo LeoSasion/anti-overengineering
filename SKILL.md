@@ -6,6 +6,9 @@ description: >
   when explicitly requested. Routes between Development, read-only Architecture
   Audit, active Governance, and reusable Debugging workflows. Use for coding,
   architecture assessment, system-wide refactoring, or codebase cleanup.
+  Chinese triggers include: 反过度设计、避免过度工程、少写不必要的代码、
+  架构治理、全库重构、统一实现、消除重复逻辑、架构审计、依赖分析、
+  模块边界、代码收敛、清理技术债。
 ---
 
 # anti-overengineering
@@ -20,10 +23,10 @@ Classify the user's intent before loading a workflow. Use the most specific expl
 
 | User intent / trigger | Mode | Required reference |
 |---|---|---|
-| Implement a feature, change behavior, fix a local issue, or refactor a bounded area | **Development** (default) | `references/modes/development.md` |
-| Inspect, assess, map, or report architecture without changing code | **Architecture Audit** | `references/modes/architecture-audit.md` |
-| Explicitly clean up, consolidate, migrate, or govern architecture across the codebase or multiple modules | **Governance** | `references/modes/governance.md` |
-| Diagnose a bug, failed test, build, performance regression, or unexpected behavior | **Debugging workflow** (embedded in current mode or standalone) | `references/workflows/systematic-debugging.md` |
+| Implement a feature, change behavior, fix a local issue, or refactor a bounded area; "新增功能", "修复 Bug", "局部重构", "优化这个模块" | **Development** (default) | `references/modes/development.md` |
+| Inspect, assess, map, or report architecture without changing code; "架构审计", "分析模块依赖", "只检查不修改", "找出技术债" | **Architecture Audit** | `references/modes/architecture-audit.md` |
+| Explicitly clean up, consolidate, migrate, or govern architecture across the codebase or multiple modules; "全面治理", "统一业务实现", "消除重复实现", "架构收敛", "清理历史遗留" | **Governance** | `references/modes/governance.md` |
+| Diagnose a bug, failed test, build, performance regression, or unexpected behavior; "排查问题", "定位根因", "测试失败" | **Debugging workflow** (embedded in current mode or standalone) | `references/workflows/systematic-debugging.md` |
 
 ### Routing priority
 
@@ -62,6 +65,8 @@ Modes share principles but not permissions or default behaviors.
 Do not let Governance's scanning, migration, deletion, or continuous-loop behavior leak into Development. Do not let Audit mutate the repository.
 
 ## 3. Shared principles
+
+中文用户可直接使用「防止过度设计」「减少不必要代码」「架构治理」「全库审计」「统一实现」「清理重复逻辑」等自然语言描述任务，无需记住英文模式名称。按实际意图路由，不做关键词机械匹配：例如「优化这个函数」仍是 Development；「全面统一项目里的订单计算逻辑」才是 Governance；「检查订单计算逻辑是否重复，不要修改」是 Architecture Audit。
 
 All modes follow the same principles. Load `references/principles/README.md` for the index and only the detailed principle files relevant to the task.
 
