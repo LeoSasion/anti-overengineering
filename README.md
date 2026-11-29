@@ -4,9 +4,9 @@
 
 # anti-overengineering
 
-**Pragmatic AI Engineering — stop overthinking, stop overengineering, build what is needed.**
+**Pragmatic AI Engineering — shared principles, context-aware workflows.**
 
-> 让 AI 在清晰的架构边界内自由实现：减少无意义复杂度，不减少必要工程质量。
+让 AI 在清晰的架构边界内自由实现：减少无意义复杂度，不减少必要工程质量。
 
 ## 为什么需要它？
 
@@ -17,28 +17,38 @@ AI 编程有几个不同的特点：
 - **修改具有不确定性：** 修改 A 模块时，可能意外影响 B 模块。
 - **容易产生重复实现：** 不知道已有能力时，AI 倾向于重新造轮子。
 
-因此，高内聚、低耦合能显著降低 AI 的认知负担和修改风险。anti-overengineering 进一步把这些架构原则转化为 AI Agent 可执行的工程判断：该约束的地方明确约束，该自由的地方允许 AI 自主选择简单实现。
+因此，高内聚、低耦合能显著降低 AI 的认知负担和修改风险。anti-overengineering 将这些原则转化为可路由、按需加载的工程工作流。
 
-## 核心原则
+## 两种核心目标
 
-- **架构边界强约束：** 系统架构、模块边界和接口契约保持稳定，避免架构漂移与隐式耦合。
-- **业务规则明确表达：** 让需求、约束和行为契约清晰，减少语义偏差。
-- **内部实现适度自由：** 不机械套用设计模式，让 AI 在边界内寻找最优实现。
-- **局部逻辑高度自由：** 简单任务不强制抽象、分层或流程化。
-- **安全与正确性优先：** 不因简化而牺牲信任边界校验、安全、数据完整性、可访问性和用户明确要求。
+- **Development — Prevent new complexity:** 日常开发中遵循架构边界、最小必要实现和渐进式修改，不自动启动全库治理。
+- **Governance — Remove existing complexity:** 在明确授权后，识别架构熵、统一权威实现、迁移调用方、删除过时实现并建立防回归约束。
+- **Architecture Audit — Read only:** 按范围检查架构并提供证据与建议，不修改代码。
+- **Debugging — Reusable workflow:** 在开发或治理过程中按需调用，先找根因，再验证修复。
+
+## 共享工程原则
+
+Single Source of Truth · Canonical Implementation · Deep Modules · High Cohesion / Low Coupling · Explicit Contracts · Locality of Change · Minimal Abstraction · Deletion over Accumulation · Enforceable Architecture · Incremental Change.
+
+**模式共享原则，但不共享越权行为。** 日常开发不会自动变成全库扫描；审计只读；治理按批次推进，并在破坏性迁移或产品决策前暂停确认。
 
 ## What it does
 
-- Establishes architecture boundaries: high cohesion, low coupling, explicit contracts, consistent conventions, incremental change.
-- Counters overengineering: speculative abstractions, unnecessary layers, duplicate validation, needless dependencies, oversized plans, and gratuitous agent orchestration.
-- Uses proportional workflows: requirement discovery, planning, TDD, debugging, review, and verification when their value justifies the cost.
-- Preserves essential safeguards: trust-boundary validation, security, data integrity, accessibility, and user requirements.
+- Prevents speculative abstractions, unnecessary defensive code, needless dependencies, and oversized workflows.
+- Uses requirement discovery, planning, TDD, debugging, review, and verification only when proportionate.
+- Supports codebase mapping, semantic duplicate detection, canonicalization, migration/deletion, and lightweight architecture enforcement when Governance is explicitly selected.
+- Preserves security, data integrity, accessibility, compatibility contracts, and user requirements.
 
 ## Repository layout
 
-- `SKILL.md` — primary Agent Skill entry point.
+- `SKILL.md` — single entry point, intent router, mode permissions, and selective reference index.
+- `references/principles/` — shared principles and detailed rationale.
+- `references/modes/` — Development, read-only Architecture Audit, and Governance.
+- `references/workflows/` — planning, testing, debugging, verification, and optional collaboration.
+- `references/governance/` — mapping, duplicate detection, canonicalization, migration, enforcement, and progress tracking.
+- `references/templates/` — optional governance artifacts.
+- `references/validation/` — routing and permission-boundary test scenarios.
 - `docs/` — finalized Chinese and English architecture guidelines.
-- `references/` — architecture, decision, workflow, debugging, collaboration, and influence notes.
 
 ## Design principle
 
@@ -48,9 +58,9 @@ AI 编程有几个不同的特点：
 
 ## Installation
 
-This repository is an Agent Skill. For compatible agents, install or copy the repository's `SKILL.md` and its referenced `references/` files into the agent's supported skill directory. Follow the installation mechanism documented by your agent platform.
+This repository is an Agent Skill. For compatible agents, install or copy `SKILL.md` and its referenced `references/` files into the agent's supported skill directory. Follow the installation mechanism documented by your agent platform.
 
-The skill instructions are written in English for broad agent compatibility. The architecture guidelines are available in Chinese and English under `docs/`.
+The Skill instructions are written in English for broad agent compatibility. The architecture guidelines are available in Chinese and English under `docs/`.
 
 ## Influences
 
