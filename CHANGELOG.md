@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.1
+
+- Removed duplicated bilingual guideline copies under `docs/`; shared principles now live under `references/principles/` as the single canonical source.
+- Added Chinese-language intent examples and natural-language routing cues to improve Skill discoverability for Chinese users.
+- Clarified that routing is semantic rather than keyword-only; local optimization remains Development, read-only inspection is Audit, and explicit cross-codebase convergence is Governance.
+
+
 ## 0.3.0
 
 - Refactored the main skill into an explicit intent router.
